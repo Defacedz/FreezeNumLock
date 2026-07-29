@@ -1,0 +1,7 @@
+# Backup of the machine's original Scancode Map, written on first run.
+# Machine-specific, never meant to be published.
+backup/
+
+# Windows clutter
+Thumbs.db
+desktop.ini
