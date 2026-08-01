@@ -2,6 +2,8 @@
 
 **Freeze Num Lock in the on position on Windows — so the key can never turn it off again.**
 
+*Read this in [Français](README.fr.md).*
+
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE)
 ![License](https://img.shields.io/badge/license-MIT-green)
